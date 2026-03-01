@@ -1,2 +1,2 @@
 # Slider
-Tech Space Project
+Tech Space Project - https://miranda-k12.github.io/Slider/
